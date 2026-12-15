@@ -1,0 +1,1458 @@
+{
+ "title": "Savoy Cocktail Book recipes, as changed for Cocktail Country",
+ "notice": "These 37 recipes are modified versions of recipes from the Open Recipe Cocktail Library (https://github.com/Tom-Camp/cocktaillibrary), which is licensed under the GNU Lesser General Public License, version 3 (LGPL-3.0). CanXSoft Inc. changed them for the Cocktail Country app: measures converted to millilitres, party-size recipes given servings, typing slips corrected, and some amounts filled in from the book's own measures. These changed recipes are released under the same licence, LGPL-3.0: https://www.gnu.org/licenses/lgpl-3.0.html. The recipes come from The Savoy Cocktail Book by Harry Craddock (1930).",
+ "license": "LGPL-3.0",
+ "original": "https://github.com/Tom-Camp/cocktaillibrary",
+ "changedBy": "CanXSoft Inc.",
+ "recipes": [
+  {
+   "name": "Alaska Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Dry gin",
+     "measure": "75 milliliter",
+     "ml": 75,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Yellow chartreuse",
+     "measure": "25 milliliter",
+     "ml": 25,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Albertine Cocktail",
+   "servings": 6,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Kirsch",
+     "measure": "2 glass",
+     "ml": 120.0,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Cointreau",
+     "measure": "2 glass",
+     "ml": 120.0,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Chartreuse",
+     "measure": "2 glass",
+     "ml": 120.0,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Maraschino liqueur",
+     "measure": "3 dash",
+     "ml": 2.7,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Alexander's Sister Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Gin",
+     "measure": "33 milliliter",
+     "ml": 33,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Cream",
+     "measure": "33 milliliter",
+     "ml": 33,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Creme de menthe",
+     "measure": "33 milliliter",
+     "ml": 33,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Alice Mine Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Italian vermouth",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Russian kummel",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Scotch whisky",
+     "measure": "2 dash",
+     "ml": 1.8,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Apple Cocktail",
+   "servings": 6,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Sweet cider",
+     "measure": "2 glass",
+     "ml": 120.0,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Gin",
+     "measure": "1 glass",
+     "ml": 60.0,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Brandy",
+     "measure": "1 glass",
+     "ml": 60.0,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Calvados",
+     "measure": "2 glass",
+     "ml": 120.0,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Apple Jack Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Italian vermouth",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Clavados",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Angostura bitters",
+     "measure": "1 dash",
+     "ml": 0.9,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Apricot Cocktail",
+   "servings": 6,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Apricot",
+     "measure": "2",
+     "ml": null,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Cognac",
+     "measure": "1.5 glass",
+     "ml": 90.0,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Peach bitters",
+     "measure": "2 teaspoon",
+     "ml": 9.86,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Gin",
+     "measure": "2 glass",
+     "ml": 120.0,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "French vermouth",
+     "measure": "2 glass",
+     "ml": 120.0,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Cut 2 apricots in half, break the stones and let the whole soak for 2 hours in a glass and a half of cognac.",
+    "Add 2 teaspoons of peach bitters, 2 glass of gin and 2 glasses of french vermouth.",
+    "Shake well and strain into cocktail glasses."
+   ]
+  },
+  {
+   "name": "Artist's (Special) Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Whiskey",
+     "measure": "33 milliliter",
+     "ml": 33,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Sherry",
+     "measure": "33 milliliter",
+     "ml": 33,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Lemon",
+     "measure": "16 milliliter",
+     "ml": 16,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Groseille syrup",
+     "measure": "16 milliliter",
+     "ml": 16,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Atty Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Dry gin",
+     "measure": "75 milliliter",
+     "ml": 75,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "French vermouth",
+     "measure": "25 milliliter",
+     "ml": 25,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Absinthe",
+     "measure": "3 dash",
+     "ml": 2.7,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Creme de voilette",
+     "measure": "3 dash",
+     "ml": 2.7,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Babbie's Special Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Gin",
+     "measure": "1 dash",
+     "ml": 0.9,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Sweet cream",
+     "measure": "33 milliliter",
+     "ml": 33,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Apricot brandy",
+     "measure": "66 milliliter",
+     "ml": 66,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Balm Cocktail",
+   "servings": 6,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": "Olive",
+   "ingredients": [
+    {
+     "name": "Orange",
+     "measure": "0.5 glass",
+     "ml": 30.0,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Cointreau",
+     "measure": "0.5 glass",
+     "ml": 30.0,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Sherry",
+     "measure": "3 glass",
+     "ml": 180.0,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Orange bitters",
+     "measure": "1 dash",
+     "ml": 0.9,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Pimento dram liqueur",
+     "measure": "2 dash",
+     "ml": 1.8,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Barbara Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Fresh cream",
+     "measure": "25 milliliter",
+     "ml": 25,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Creme de cacao",
+     "measure": "25 milliliter",
+     "ml": 25,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Vodka",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Barney Barnato Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Capertif",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Brandy",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Angostura bitters",
+     "measure": "1 dash",
+     "ml": 0.9,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Curaçao",
+     "measure": "1 dash",
+     "ml": 0.9,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Stir well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Barton Special Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Calvados",
+     "measure": "25 milliliter",
+     "ml": 25,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Scotch whisky",
+     "measure": "25 milliliter",
+     "ml": 25,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Dry gin",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Bass Wyatt Cocktail",
+   "servings": 5,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": "Grated nutmeg",
+   "ingredients": [
+    {
+     "name": "Egg",
+     "measure": "4",
+     "ml": null,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Dry gin",
+     "measure": "4 glass",
+     "ml": 240.0,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Cherry brandy",
+     "measure": "0.5 glass",
+     "ml": 30.0,
+     "garnish": true,
+     "optional": false
+    },
+    {
+     "name": "Lemon",
+     "measure": "0.5 glass",
+     "ml": 30.0,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Powdered sugar",
+     "measure": "0.5 tablespoon",
+     "ml": 7.39,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Vanilla extract",
+     "measure": "0.5 tablespoon",
+     "ml": 7.39,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Beat up 4 eggs.",
+    "Add all of the ingredients to a shaker.",
+    "Strain into medium-sized glass with sugared rim."
+   ]
+  },
+  {
+   "name": "Big Boy Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Brandy",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Cointreau",
+     "measure": "25 milliliter",
+     "ml": 25,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Sirop-de-citron",
+     "measure": "25 milliliter",
+     "ml": 25,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Biltong Dry Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Dubonnet",
+     "measure": "25 milliliter",
+     "ml": 25,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Gin",
+     "measure": "25 milliliter",
+     "ml": 25,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Capertif",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Orange bitters",
+     "measure": "1 dash",
+     "ml": 0.9,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Blackthorn Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Irish whiskey",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "French vermouth",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Absinthe",
+     "measure": "3 dash",
+     "ml": 2.7,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Angostura bitters",
+     "measure": "3 dash",
+     "ml": 2.7,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Bloodhound Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "French vermouth",
+     "measure": "25 milliliter",
+     "ml": 25,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Dry gin",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Strawberry",
+     "measure": null,
+     "ml": null,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Blue Devil Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Dry gin",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Lemon",
+     "measure": "25 milliliter",
+     "ml": 25,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Maraschino liqueur",
+     "measure": "25 milliliter",
+     "ml": 25,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Blues Cocktail",
+   "servings": 6,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Whiskey",
+     "measure": "4 glass",
+     "ml": 240.0,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Curaçao",
+     "measure": "1 glass",
+     "ml": 60.0,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Syrup of prunes",
+     "measure": "1 teaspoon",
+     "ml": 4.93,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Pour over plenty of cracked ice and shake for longer and more thoroughly than usual.",
+    "Serve very cold."
+   ]
+  },
+  {
+   "name": "Broadway Smile Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Crème de cassi",
+     "measure": "33 milliliter",
+     "ml": 33,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Swedish punch",
+     "measure": "33 milliliter",
+     "ml": 33,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Cointreau",
+     "measure": "33 milliliter",
+     "ml": 33,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Use a liqueur glass and pour carefully so the ingredients do not mix."
+   ]
+  },
+  {
+   "name": "Brooklyn Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Canadina whiskey",
+     "measure": "66 milliliter",
+     "ml": 66,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "French vermouth",
+     "measure": "33 milliliter",
+     "ml": 33,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Amer picon",
+     "measure": "1 dash",
+     "ml": 0.9,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Maraschino liqueur",
+     "measure": "1 dash",
+     "ml": 0.9,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Byrrh Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "French vermouth",
+     "measure": "33 milliliter",
+     "ml": 33,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Canadian whiskey",
+     "measure": "33 milliliter",
+     "ml": 33,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Byrrh",
+     "measure": "33 milliliter",
+     "ml": 33,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "C.F.H. Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Gin",
+     "measure": "33 milliliter",
+     "ml": 33,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Calvados",
+     "measure": "16 milliliter",
+     "ml": 16,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Swedish punch",
+     "measure": "16 milliliter",
+     "ml": 16,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Lemon",
+     "measure": "16 milliliter",
+     "ml": 16,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Grenadine",
+     "measure": "16 milliliter",
+     "ml": 16,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Cabaret Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": "Cherry",
+   "ingredients": [
+    {
+     "name": "Dry gin",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Caperitif",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Angostura bitters",
+     "measure": "1 dash",
+     "ml": 0.9,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Absinthe",
+     "measure": "1 dash",
+     "ml": 0.9,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Cablegram Cocktail",
+   "servings": 1,
+   "glass": "Highball glass",
+   "ice": "several clear square ice cubes, a few catching the light",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Canadian whiskey",
+     "measure": "1 glass",
+     "ml": 60.0,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Lemon",
+     "measure": "0.5",
+     "ml": null,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Powdered sugar",
+     "measure": "0.5 tablespoon",
+     "ml": 7.39,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Ginger ale",
+     "measure": "to top",
+     "ml": null,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients but the ginger ale to a shaker with ice.",
+    "Shake well and strain into a ice filled medium-sized glass.",
+    "Top with ginger ail."
+   ]
+  },
+  {
+   "name": "Café Kirsch Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Kirsch",
+     "measure": "1 oz",
+     "ml": 30,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Egg white",
+     "measure": "1",
+     "ml": null,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Sugar",
+     "measure": "0.5 tablespoon",
+     "ml": 7.39,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Cold coffee",
+     "measure": "2 oz",
+     "ml": 60,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Calvados Cocktail",
+   "servings": 6,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Calvados",
+     "measure": "2 glass",
+     "ml": 120.0,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Orange",
+     "measure": "2 glass",
+     "ml": 120.0,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Cointreau",
+     "measure": "1 glass",
+     "ml": 60.0,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Orange bitters",
+     "measure": "1 glass",
+     "ml": 60.0,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glasses."
+   ]
+  },
+  {
+   "name": "Campden Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Dry gin",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Countreau",
+     "measure": "25 milliliter",
+     "ml": 25,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Kina lillet",
+     "measure": "25 milliliter",
+     "ml": 25,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Capetown Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": "Lemon twist",
+   "ingredients": [
+    {
+     "name": "Curaçao",
+     "measure": "3 dash",
+     "ml": 2.7,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Caperitif",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Canadian whiskey",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Angostura bitters",
+     "measure": "1 dash",
+     "ml": 0.9,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Caruso Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Dry gin",
+     "measure": "33 milliliter",
+     "ml": 33,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "French vermouth",
+     "measure": "33 milliliter",
+     "ml": 33,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Green creme de menthe",
+     "measure": "33 milliliter",
+     "ml": 33,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Castle Dip Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Apple brandy",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "White creme de menthe",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Absinthe",
+     "measure": "3 dash",
+     "ml": 2.7,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Cats-eye Cocktail",
+   "servings": 6,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": "Olive",
+   "ingredients": [
+    {
+     "name": "Lemonade",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Water",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Gin",
+     "measure": "200 milliliter",
+     "ml": 200,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Cointreau",
+     "measure": "50 milliliter",
+     "ml": 50,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "French vermouth",
+     "measure": "190 milliliter",
+     "ml": 190,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Kirsch",
+     "measure": "1 dessert spoon",
+     "ml": null,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a mixing glass with ice.",
+    "Stir well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "Cecil Pick-Me-Up Cocktail",
+   "servings": 1,
+   "glass": "Wine glass",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Brandy",
+     "measure": "100 milliliter",
+     "ml": 100,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Castor sugar",
+     "measure": "1 teaspoon",
+     "ml": 4.93,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Egg",
+     "measure": "1",
+     "ml": null,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Champagne",
+     "measure": "to top",
+     "ml": null,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients, but the champagne, to a mixing glass with ice.",
+    "Stir well and strain into a medium-sized wine glass and top with champagne."
+   ]
+  },
+  {
+   "name": "The Apple Jack Rabbit Cocktail",
+   "servings": 1,
+   "glass": "Coupe",
+   "ice": "no ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Applejack",
+     "measure": "1.5 oz",
+     "ml": 44.36,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Lemon",
+     "measure": "1",
+     "ml": null,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Orange",
+     "measure": "1",
+     "ml": null,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Maple syrup",
+     "measure": "1.5 oz",
+     "ml": 44.36,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with ice.",
+    "Shake well and strain into a cocktail glass."
+   ]
+  },
+  {
+   "name": "The Barbary Coast Cocktail",
+   "servings": 1,
+   "glass": "Highball glass",
+   "ice": "piled high with fine crushed ice",
+   "garnish": null,
+   "ingredients": [
+    {
+     "name": "Gin",
+     "measure": "25 milliliter",
+     "ml": 25,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Scotch whisky",
+     "measure": "25 milliliter",
+     "ml": 25,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Creme de cacao",
+     "measure": "25 milliliter",
+     "ml": 25,
+     "garnish": false,
+     "optional": false
+    },
+    {
+     "name": "Cream",
+     "measure": "25 milliliter",
+     "ml": 25,
+     "garnish": false,
+     "optional": false
+    }
+   ],
+   "steps": [
+    "Add all ingredients to a shaker with crushed ice.",
+    "Shake well and pour into a highball glass."
+   ]
+  }
+ ]
+}
